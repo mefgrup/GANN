@@ -1,0 +1,2 @@
+# GANN
+tradingview
